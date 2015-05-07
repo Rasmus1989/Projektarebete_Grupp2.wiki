@@ -1,16 +1,25 @@
-# Gruppkontrakt
-Tider: Vi siktar på att arbeta på de utsatta/rekommenderade tiderna från Lars. Alltså mån-fre 9.15-17ish 
+## Grupp 2
+### Tider
+Vi siktar på att arbeta på de utsatta/rekommenderade tiderna från Lars. Alltså mån-fre 9.15-17ish. 
+Kommer man inte i tid, väntar gruppen inte på den personen.
 
-Regler: Kommunikation! 
-Man måste meddela sen ankomst eller förhinder i förhand. Det är alla i gruppens ansvar att behålla kommunikationen på en hög nivå.   
+### Kommunikation 
+Man måste meddela sen ankomst eller förhinder i förhand. Det är alla i gruppens ansvar att hålla kommunikationen på en hög nivå.   
+
 Morgonmöte varje dag, där vi går igenom gårdagen, framgångar/problem, arbetet idag. Vad har du gjort? Vad ska du göra? Problem? 
-Kommer man inte i tid, väntar gruppen inte på den personen. 
+ 
 Ändringar meddelas senast 12 timmar tidigare.
 
--bryter man mot detta måste man bjuda resten av gruppen på kaffe. 
+**Bryter man mot detta måste man bjuda resten av gruppen på kaffe.**
 
-Tidsplanering: liten = mindre än en dag, mellan = en dag, stor = mer än en dag. 
+### Övrigt
+**Tidsuppskattningsenheter för sprint-tasks**  
+* Liten = Mindre än en dag
+* Mellan = En dag, 
+* Stor = Mer än en dag. 
 
-Ambitionsnivå: Hög! 
+**Ambitionsnivå**  
+Hög! 
 
-Grupp 2, Rasmus Borg, Viktor Nilsson, David Knutsson, Nils Lindgren, Markus Nilsson, Emelie Larsson, Emilia Lindholm
+### Gruppmedlemmar
+Rasmus Borg, Viktor Nilsson, David Knutsson, Nils Lindgren, Marcus Nilsson, Emelie Larsson, och Emilia Lindholm.
