@@ -1,4 +1,4 @@
-Gruppkontrakt
+# Gruppkontrakt
 Tider: Vi siktar på att arbeta på de utsatta/rekommenderade tiderna från Lars. Alltså mån-fre 9.15-17ish 
 
 Regler: Kommunikation! 
