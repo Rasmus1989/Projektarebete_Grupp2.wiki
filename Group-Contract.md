@@ -10,7 +10,7 @@ Morning meetings every day. In this meeting we´ll talk about yesterday, problem
  
 Changes in the time table, or any other, has to be brought up, and the whole group needs to be notified at least 12 hours before.
 
-**If you break any of these rules, or if you don't take your responsibility for the group you have to, 1. Buy coffee for everyone. 2. Take your responsibility and tell the group why you didn't do your task. How you will make it up to the group**
+**If you break any of these rules, or if you don't take your responsibility for the group you have to, 1. Buy coffee for everyone. 2. Take your responsibility and tell the group why you didn't do your task. And how you will make it up to them**
 
 ### Other
 **Time span for sprint-tasks**  
