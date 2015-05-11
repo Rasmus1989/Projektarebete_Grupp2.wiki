@@ -8,6 +8,9 @@ Description of the concept and the first mockups.
 ####[Feasibility Studies](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Feasibility-Studies)
 Description of our research into the feasibility of the project.
 
+####[Flowchart](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Flowchart)
+Flowchart to describe how the application works.
+
 ####[Group Contract](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Group-Contract)
 Our group contract with the rules we've decided for our collaboration for this project.
 
