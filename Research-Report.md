@@ -28,13 +28,13 @@ Detta är inte något vi kommer försöka kopiera eller göra om. Vi har med det
 
 För att undersöka bilebioenfioeojgoekep
 
-https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram1.png
+![Diagram1](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram1.png)
 
-https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram2%20(2).png
+![Diagram2](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram2%20(2).png)
 
-https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram3.png
+![Diagram3](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram2%20(2).png)
 
-https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/image.png
+![Diagram4](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram3.png)
 
 Grupp 2, Rasmus Borg, Emilia Lindholm, Emelie Larsson, Marcus Nilsson, David Knutsson, Viktor Nilsson, Nils Lindgren
 Thursday 7 May 2015
