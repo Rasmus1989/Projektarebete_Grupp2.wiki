@@ -26,5 +26,15 @@ För att förstå essensen av diagram och statistik har vi tittat på Ted Talks 
 http://www.ted.com/talks/chris_jordan_pictures_some_shocking_stats?language=en# http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization?language=en
 Detta är inte något vi kommer försöka kopiera eller göra om. Vi har med detta eftersom det har inspirerat och visat oss sätt att framställa statistik på ett annorlunda sätt. Dessutom visar det vilken kraft ordentligt presenterad statistik kan ha. De visar tydliga exempel på hur man kan ställa statistik i relation till varandra, för att visa hur ett resultat “verkligen” ser ut. Dessutom visar de vilka oändliga möjligheter det finns när det kommer till att visa och framställa data.
 
+För att undersöka bilebioenfioeojgoekep
+
+https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram1.png
+
+https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram2%20(2).png
+
+https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram3.png
+
+https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/image.png
+
 Grupp 2, Rasmus Borg, Emilia Lindholm, Emelie Larsson, Marcus Nilsson, David Knutsson, Viktor Nilsson, Nils Lindgren
 Thursday 7 May 2015
