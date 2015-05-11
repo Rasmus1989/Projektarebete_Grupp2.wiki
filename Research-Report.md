@@ -1,4 +1,4 @@
-## Research Report
+# Research Report
 
 När man läser artiklar om offentliga skärmar märker man ganska snabbt att som designer måste man känna till och därefter anpassa produkten efter social-psykologiska aspekter. Vi har till stor del läst Neal Burgers artikel Types of Public Interactive Display Technologies and How to Motivate Users to Interact, där han belyser just detta.
 Han har flera exempel på hur man som användare är ganska passiv på allmänna platser och därav tänker minst två gånger innan man vågar interagera med en publik skärm.
@@ -21,6 +21,7 @@ För att få en uppfattning om hur människor, speciellt studenter (som vi ser s
 2
 IDK14 Pfi3 / Mfi2 Malmö Högskola 2015
 Presentationen av data kommer att spela en stor roll i vårt projekt. Som Burger skrev så måste det som visas på skärmen vara klart, tydligt men framför allt estetiskt tilltalande, så användaren vill stanna upp och ta del av informationen. Vi kommer ta avstånd från klassiska stapel- och cirkeldiagram för att istället skapa något mer spännande och unikt. Men, vi ska tillägga att i version 1.0 (demoversionen) är planen att göra produkten samt presentationen av statistik väldigt enkel, så vi kan se att det fungerar. Efter det kan vi lägga mer tid på att skapa mer nå- got tilltalande och kreativt.
+
 För att förstå essensen av diagram och statistik har vi tittat på Ted Talks där David McCandless och Chris Jordan föreläser om olika tekniker för presentation av statistik.
 http://www.ted.com/talks/chris_jordan_pictures_some_shocking_stats?language=en# http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization?language=en
 Detta är inte något vi kommer försöka kopiera eller göra om. Vi har med detta eftersom det har inspirerat och visat oss sätt att framställa statistik på ett annorlunda sätt. Dessutom visar det vilken kraft ordentligt presenterad statistik kan ha. De visar tydliga exempel på hur man kan ställa statistik i relation till varandra, för att visa hur ett resultat “verkligen” ser ut. Dessutom visar de vilka oändliga möjligheter det finns när det kommer till att visa och framställa data.
