@@ -26,15 +26,20 @@ För att förstå essensen av diagram och statistik har vi tittat på Ted Talks 
 http://www.ted.com/talks/chris_jordan_pictures_some_shocking_stats?language=en# http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization?language=en
 Detta är inte något vi kommer försöka kopiera eller göra om. Vi har med detta eftersom det har inspirerat och visat oss sätt att framställa statistik på ett annorlunda sätt. Dessutom visar det vilken kraft ordentligt presenterad statistik kan ha. De visar tydliga exempel på hur man kan ställa statistik i relation till varandra, för att visa hur ett resultat “verkligen” ser ut. Dessutom visar de vilka oändliga möjligheter det finns när det kommer till att visa och framställa data.
 
-För att undersöka bilebioenfioeojgoekep
+För att undersöka vår målgrupps (främst studenter) intresse av vår konceptidé, skickade vi ut en enkät till ett flertal människor med fyra korta frågor om hur och om man hade agerat med en sådan här typ av applikation.
+Resultatet var mestadels positivt, då de flesta deltagarna svarade att de hade kunnat delta i olika omröstningar på en offentlig skärm. Dock svarade de flesta att de inte hade kunnat tänka sig lägga upp en egen fråga på en skärm. 
 
+För att motverka detta resultatet tänker vi jobba på vår applikation så att den lockar fler användare att lägga upp frågor, och göra det roligare för alla medverkande. Till exempel göra det mer attraktivt visuellt. 
+
+Diagram på enkätsvaren:
 ![Diagram1](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram1.png)
 
 ![Diagram2](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram2%20(2).png)
 
-![Diagram3](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram2%20(2).png)
+![Diagram3](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram3.png)
 
-![Diagram4](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/diagram3.png)
+![Diagram4](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/image.png)
+
 
 Grupp 2, Rasmus Borg, Emilia Lindholm, Emelie Larsson, Marcus Nilsson, David Knutsson, Viktor Nilsson, Nils Lindgren
 Thursday 7 May 2015
