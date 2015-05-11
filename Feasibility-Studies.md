@@ -12,11 +12,13 @@ There’s multiple survey-apps and websites out there. We’ve taken a closer lo
 
 [Straw Poll](http://strawpoll.me/) for example is a quick and easy way to throw up a survey with multiple choices. The way it works is simply that you fill in the question and a couple of answer and boom, you got a survey. You can then copy/paste an url to whoever you want to participate in the survey. 
 
-![](https://github.com/Rasmus1989/Projektarebete_Grupp2/wikiResources/strawpoll.png)
+![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/strawpoll.png)
 
 This site shows us that the interface does not have to so extensive. As you can see in the picture above, there’s basically only 3 necessary interactive parts which are: Question, answers and the create poll button. This has given us good ideas on how to approach our app interface. We’ve taken this easy interface into account as we’re trying to take out too many options and just focus on the user being able to ask funny/interesting questions. Though the appearance might not be what we’re looking for, it shows us that it doesn’t have to be that hard to get a survey app up and running.
 
 [Survey Monkey](https://sv.surveymonkey.com/) on the other hand is a perfect example of providing many, many options in order to make your own personalized survey. Survey Monkey is a company that provides survey solutions easily accessible and to some degree, for free. However if you want to use expert templates you have to become a premium member. 
+
+![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/surveymonkey.png)
 
 As you can see in the figure on top, survey monkey gives you plenty of choices and options to customize your survey to your own specific needs. Unlike Straw Poll that let’s throw out a quick survey, Survey Monkey caters to people who often need to do extensive surveys.
 
