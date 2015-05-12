@@ -14,12 +14,10 @@ www.quicktapsurvey.com www.kwiksurveys.com www.freeonlinesurveys.com www.surveym
 Vi har inspirerats av quicktapsurvey.com och vi kommer utforma vår produkt på liknande sätt. Vi kommer skala ner på alternativ, antal steg, samt göra layouten ren och enkel.
 
 1
-￼IDK14 Pfi3 / Mfi2 Malmö Högskola 2015
 För att få en uppfattning om hur människor, speciellt studenter (som vi ser som en målgrupp), känner för konceptet gjorde vi en enkätundersökning. Totalt 20 personer frågades, där 75 % är studerande. Resultatet ser ut såhär:
 ￼￼￼￼Man kan se att 16/20 kan tänka sig att medverka i olika undersökningar via offentliga skärmar. Medan bara 25% skulle tänka sig att skapa undersökningar via en offentlig skärm. Detta är mycket viktig information för oss. Vi ser att vi måste göra det väldigt enkelt att skapa en undersökning så att de 25% inte ändrar sig. Samtidigt ser vi att relationen mellan de som kan tänka sig vara med på undersökningen samt de som vill skapa undersökning fungerar. Det är mycket positivt att nästan 80% av de tillfrågade vill vara med och delta i undersökningar.
 
 2
-IDK14 Pfi3 / Mfi2 Malmö Högskola 2015
 Presentationen av data kommer att spela en stor roll i vårt projekt. Som Burger skrev så måste det som visas på skärmen vara klart, tydligt men framför allt estetiskt tilltalande, så användaren vill stanna upp och ta del av informationen. Vi kommer ta avstånd från klassiska stapel- och cirkeldiagram för att istället skapa något mer spännande och unikt. Men, vi ska tillägga att i version 1.0 (demoversionen) är planen att göra produkten samt presentationen av statistik väldigt enkel, så vi kan se att det fungerar. Efter det kan vi lägga mer tid på att skapa mer något tilltalande och kreativt.
 
 För att förstå essensen av diagram och statistik har vi tittat på Ted Talks där David McCandless och Chris Jordan föreläser om olika tekniker för presentation av statistik.
