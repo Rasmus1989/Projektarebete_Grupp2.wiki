@@ -17,5 +17,7 @@ This will be sent in realtime to the public screen were the result will be shown
 
 Hopefully this will be both practical for those who want to use this product for research, but also fun for those who just want to play around; but most importantly, we want to make the outcome of the survey beautiful and pleasing to the eye. 
 
-concept structor
-https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/LustigaFragorKoncept.png?raw=true
+concept structure
+![concept structure]
+(https://raw.githubusercontent.com/Rasmus1989/Projektarebete_Grupp2/master/WikiResources/LustigaFragorKoncept.png)
+*concept structure*
