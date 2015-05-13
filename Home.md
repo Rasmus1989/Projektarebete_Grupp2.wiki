@@ -14,5 +14,8 @@ Flowchart to describe how the application works.
 ####[Group Contract](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Group-Contract)
 Our group contract with the rules we've decided for our collaboration for this project.
 
+####[Logo](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Logo)
+The logo and its colours.
+
 ####[Research Report](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Research-Report)
 Summary of our previous research.
