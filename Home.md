@@ -2,6 +2,11 @@
 This is the wiki for the final project of Rasmus Borg, Viktor Nilsson, David Knutsson, Nils Lindgren, Marcus Nilsson, Emelie Larsson, and Emilia Lindholm.
 
 ##Index
+
+###[Product Log](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Product-log)
+Product log with information on the project process on a week-to-week basis.
+
+
 ####[Detailed Concept Description & Graphic Profile](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Detailed-Concept-Description-&-Graphic-Profile)
 Description of the concept and the first mockups.
 
