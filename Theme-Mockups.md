@@ -11,4 +11,4 @@ Alternatives:
 ![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/choco.png)
 ![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/strawberry.png)
 ![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/pear.png)
-![](https://github.com/Rasmus1989/Projektarebete_Grupp2/tree/master/WikiResources/vanilla.PNG)
+![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/vanilla.PNG)
