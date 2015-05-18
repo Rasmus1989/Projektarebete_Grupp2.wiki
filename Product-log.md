@@ -3,7 +3,7 @@ This is where we're putting updated info on how our process is going on a week-t
 ####Project Week 3
 
 
-####Project Week 2
+####Project Week 2 (UPDATED)
 During project week two we dove deeper in to working out the basic function of firebase and the connection between it and our project code. We also put a lot of effort in to working out a graphical visualisation to be shown on the sprint demo.
 
 This was also a very short week, which meant that we didn't want to overwork anything and decided to find more feasible goals for the sprint. What came out of it was a working demo that showed how our function is supposed to work, though crude in display and design. We both designed a logo and decided on a name for the app - Count Me in.
