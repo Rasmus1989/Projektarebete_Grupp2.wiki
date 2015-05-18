@@ -24,3 +24,6 @@ The logo and its colours.
 
 ####[Research Report](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Research-Report)
 Summary of our previous research.
+
+####[Theme Mockups](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Theme-Mockups)
+Gallery of theme suggestions.
