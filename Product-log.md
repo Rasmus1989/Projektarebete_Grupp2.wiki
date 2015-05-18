@@ -18,3 +18,8 @@ During project week one we started by creating a group contract, defining the ru
 We worked out the basics of the Firebase platform, working with Lars predesigned repository from github. We also started sketching out some ideas of possible themes for the main screen display. For the weekly sprint we had two representatives from the group explain our concept and show the graphics we'd worked out so far for this week.
 
 Work of the week:
+[Group contract](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Group-Contract)
+[Feasibility Studies](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Feasibility-Studies)
+[Detailed Concept Description & Graphical Profile](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Detailed-Concept-Description-&-Graphic-Profile)
+[Research Report](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Research-Report)
+[Flowchart](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Flowchart)
