@@ -29,5 +29,5 @@
 #####Starry Sky (Emilia)
 ![starskytema](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/stars-01.png)
 
-##### Till havs (David)
-![starskytema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/havs-tema.png?raw=true)
+#####Till havs (David)
+![Till havs](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/havs-tema.png?raw=true)
