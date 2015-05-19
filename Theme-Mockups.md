@@ -15,13 +15,13 @@
 
 
 #####Färger (Rasmus)
-![färgtema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Color.png
+![färgtema](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Color.png)
 
 #####Frukt (Rasmus)
-![frukttema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Fruit.png
+![frukttema](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Fruit.png)
 
 #####Stjärna (Rasmus)
-![stjärntema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Star_Rainbow.png
+![stjärntema](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Star_Rainbow.png)
 
 #####Droppar (Rasmus)
-![dropptema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Drop_sketch.png
+![dropptema](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Drop_sketch.png)
