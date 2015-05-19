@@ -4,7 +4,7 @@
 #####Tentacle Theme (Emilia)
 ![Tentacles](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/tentacles-01.png)
 
-#####Icea Cream Theme (Viktor)
+#####Ice Cream Theme (Viktor)
 ![Ice Cream Theme](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/ice-cream.JPG)
 
 
@@ -12,3 +12,16 @@
 ![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/strawberry.png)
 ![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/pear.png)
 ![](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/vanilla.PNG)
+
+
+#####Färger (Rasmus)
+![färgtema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Color.png
+
+#####Frukt (Rasmus)
+![frukttema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Fruit.png
+
+#####Stjärna (Rasmus)
+![stjärntema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Star_Rainbow.png
+
+#####Droppar (Rasmus)
+![dropptema]https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Drop_sketch.png
