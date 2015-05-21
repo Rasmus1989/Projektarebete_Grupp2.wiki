@@ -31,3 +31,12 @@
 
 #####Till havs (David)
 ![Till havs](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/havs-tema.png?raw=true)
+
+#####Flaskor (Emelie)
+![Flaskor](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Flasktema.png)
+
+#####Burkar (Emelie)
+![Burkar](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/burktema.png)
+
+#####Ballonger (Emelie)
+![Ballonger](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/Ballongtema.png)
