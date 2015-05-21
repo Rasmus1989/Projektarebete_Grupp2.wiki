@@ -5,7 +5,7 @@
  	        FirebaseData fbData;
   	     	JLabel myLabel;
 
-       public void DummyTheme(){
+       public DummyTheme(){
 		setLayout(null);
 
               	myLabel = new JLabel("New label");
