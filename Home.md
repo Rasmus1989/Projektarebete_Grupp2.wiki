@@ -6,6 +6,8 @@ This is the wiki for the final project of Rasmus Borg, Viktor Nilsson, David Knu
 ###[Product Log](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Product-log)
 Product log with information on the project process on a week-to-week basis.
 
+###[Concept card](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/ConceptCard.png)
+Poster of the concept.
 
 ####[Detailed Concept Description & Graphic Profile](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Detailed-Concept-Description-&-Graphic-Profile)
 Description of the concept and the first mockups.
