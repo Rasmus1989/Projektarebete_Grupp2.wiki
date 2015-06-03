@@ -12,4 +12,4 @@ This theme presents data using bottles and the amount of liquid in them. It's ba
 It can handle up to 6 alternatives. More and the bottles might fall of the table.
 
 # Baloons
-<bild>
+![Ballong](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/balloonmindre.png)
