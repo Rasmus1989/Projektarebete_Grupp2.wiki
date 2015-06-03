@@ -10,8 +10,10 @@ This theme presents data using stacked ice cubes. It can theoretically handle in
 ![Glass](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/icecream.jpg)
 
 # Bottles
-<bild>
+![flaska](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/bottlesscreenshot.png)
+
 This theme presents data using bottles and the amount of liquid in them. It's basically a bar graph.
 It can handle up to 6 alternatives. More and the bottles might fall of the table.
 
 # Baloons
+![Ballong](https://github.com/Rasmus1989/Projektarebete_Grupp2/blob/master/WikiResources/balloonscreenshot.png)
