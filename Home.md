@@ -28,5 +28,8 @@ Summary of our previous research.
 ####[Theme Mockups](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Theme-Mockups)
 Gallery of theme suggestions.
 
+####[Theme template](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Theme-template)
+Short code snippet to get you started with themes.
+
 ####[Themes](https://github.com/Rasmus1989/Projektarebete_Grupp2/wiki/Themes)
 Introduction to the default themes.
