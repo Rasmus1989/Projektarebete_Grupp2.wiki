@@ -1,0 +1,1 @@
+The Balloon Theme uses up to six animated balloons to show the data. With a nice blue sky in the background. The data is presented in percent, plus the size of the balloons.
